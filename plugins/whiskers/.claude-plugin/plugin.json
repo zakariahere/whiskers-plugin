@@ -1,0 +1,10 @@
+{
+  "name": "whiskers",
+  "version": "0.1.0",
+  "description": "Build MCP (2026-07-28) servers and clients in Scala with whiskers: an API skill with compiled examples, an end-to-end server scaffolder, a code reviewer agent, guard hooks and evals. Unofficial; not affiliated with Anthropic or the MCP project.",
+  "author": { "name": "Zakaria Bouazza", "url": "https://github.com/zakariahere" },
+  "homepage": "https://github.com/zakariahere/whiskers-plugin",
+  "repository": "https://github.com/zakariahere/whiskers-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["scala", "mcp", "model-context-protocol", "whiskers", "cats-effect", "fs2", "http4s"]
+}

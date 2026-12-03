@@ -1,0 +1,10 @@
+target/
+.bsp/
+.metals/
+.bloop/
+.idea/
+.scala-build/
+node_modules/
+plugins/whiskers/evals/results/
+.env
+.env.*

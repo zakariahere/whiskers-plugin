@@ -1,0 +1,13 @@
+{
+  "name": "whiskers-plugin",
+  "owner": { "name": "Zakaria Bouazza", "url": "https://github.com/zakariahere" },
+  "description": "Claude Code plugin for building Model Context Protocol (2026-07-28) servers and clients in Scala with whiskers. Unofficial; not affiliated with Anthropic or the MCP project.",
+  "plugins": [
+    {
+      "name": "whiskers",
+      "source": "./plugins/whiskers",
+      "description": "whiskers API skill, MCP server scaffolder, reviewer agent, guard hooks and evals for Scala MCP servers and clients.",
+      "category": "development"
+    }
+  ]
+}
